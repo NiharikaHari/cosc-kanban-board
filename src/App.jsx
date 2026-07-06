@@ -124,6 +124,13 @@ export default function App() {
     setDeletingColumn(null);
   }
 
+  function handleEditCard(cardId, text) {
+    setState((prev) => ({
+      ...prev,
+      cards: { ...prev.cards, [cardId]: { ...prev.cards[cardId], text } },
+    }));
+  }
+
   function handleDeleteCard(columnId, cardId) {
     setState((prev) => {
       const cards = { ...prev.cards };
@@ -157,6 +164,7 @@ export default function App() {
               onDrop={handleDrop}
               onColumnDragStart={handleColumnDragStart}
               onDelete={handleDeleteCard}
+              onEditCard={handleEditCard}
               onAddCard={handleAddCard}
               onEditColumn={handleEditColumn}
               onRequestDeleteColumn={handleRequestDeleteColumn}

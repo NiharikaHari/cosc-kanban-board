@@ -113,6 +113,14 @@
   word-break: break-word;
 }
 
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.card-edit,
 .card-delete {
   background: none;
   border: none;
@@ -121,10 +129,30 @@
   line-height: 1;
   cursor: pointer;
   padding: 0 2px;
+  display: flex;
+  align-items: center;
+}
+
+.card-edit:hover {
+  color: #0c66e4;
 }
 
 .card-delete:hover {
   color: #b23;
+}
+
+.card-edit-input {
+  flex: 1;
+  border: 1px solid #388bff;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-size: 0.9rem;
+  color: #172b4d;
+  background: #fff;
+}
+
+.card-edit-input:focus {
+  outline: none;
 }
 
 .add-card-form {

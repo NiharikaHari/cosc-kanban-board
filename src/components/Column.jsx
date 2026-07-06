@@ -7,6 +7,7 @@ export default function Column({
   onDragStart,
   onDrop,
   onDelete,
+  onEditCard,
   onAddCard,
   onEditColumn,
   onRequestDeleteColumn,
@@ -106,6 +107,7 @@ export default function Column({
             columnId={column.id}
             onDragStart={onDragStart}
             onDelete={onDelete}
+            onEdit={onEditCard}
           />
         ))}
       </div>
